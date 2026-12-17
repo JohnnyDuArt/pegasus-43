@@ -75,6 +75,18 @@ Measured on 17 Dec 2026 with the settings above. I ran 3 runs on the current cod
 | Smallest size button | 48 px | 48 px | 48 px | ≥ 48 px | PASS |
 | Lighthouse performance | 100 | 100 | 100 | ≥ 90 | PASS |
 
+**Vercel** (https://pegasus-43-chi.vercel.app/, 17 Dec 2026, with the 8 December stock: 9 sold out, 7 low, 10 in stock):
+
+| Check | Run 1 | Run 2 | Run 3 | Budget | Result |
+|---|---|---|---|---|---|
+| Lighthouse performance (mobile) | 100 | 100 | 100 | ≥ 90 | PASS |
+| FCP / LCP | 0.9 s / 0.9 s | 0.9 s / 0.9 s | 0.9 s / 0.9 s | – | – |
+| CLS / TBT | 0 / 0 ms | 0 / 0 ms | 0 / 0 ms | – | – |
+| Grid moved after first paint | 0 px | 0 px | 0 px | ≤ 0 px | PASS |
+| Smallest size button | 48 px | 48 px | 48 px | ≥ 48 px | PASS |
+
+The full Lighthouse report is in `evidence/lighthouse-mobile-vercel.html`, and a 375 px phone screenshot with US M 8.5 tapped is in `evidence/phone-375-size-M8.5-tapped.png`. To take that screenshot again, run `npm run screenshot`.
+
 ## 5. Run the tests yourself
 
 You need Node 18 or newer and Google Chrome. If Chrome is not in its usual place, set `CHROME_PATH`.

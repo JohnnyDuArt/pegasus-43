@@ -28,7 +28,8 @@ const runs = [];
 for (let i = 1; i <= RUNS; i++) {
   const chrome = await chromeLauncher.launch({ chromeFlags: ['--headless=new'] });
   try {
-    const { lhr } = await lighthouse(URL_, { port: chrome.port, output: 'json' }, config);
+    const { lhr, report } = await lighthouse(URL_, { port: chrome.port, output: ['json', 'html'] }, config);
+    writeFileSync(join(OUT, `lighthouse-run${i}.html`), report[1]);
     const a = lhr.audits;
     runs.push({
       run: i,

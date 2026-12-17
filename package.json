@@ -6,6 +6,7 @@
     "build:grid": "node perf/prerender-grid.mjs",
     "test:grid": "node perf/grid-test.mjs",
     "test:lighthouse": "node perf/lighthouse-check.mjs",
+    "screenshot": "node perf/phone-screenshot.mjs",
     "test": "npm run test:grid && npm run test:lighthouse"
   },
   "devDependencies": {

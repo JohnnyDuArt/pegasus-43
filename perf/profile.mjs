@@ -1,7 +1,7 @@
 // Settings copied from "Web Platform Slow 4G Mobile Check Profile" (lighthouse_settings + watched_elements).
 // Every test in this folder imports them from here, so each run uses exactly the same phone and network.
 
-export const DEFAULT_URL = 'https://johnnyduart.github.io/pegasus-43/';
+export const DEFAULT_URL = 'https://pegasus-43-chi.vercel.app/';
 
 export const lighthouseSettings = {
   formFactor: 'mobile',
