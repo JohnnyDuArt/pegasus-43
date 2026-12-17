@@ -49,7 +49,7 @@ A review also flagged a third risk. `fitLabels()` ran again on `document.fonts.r
 | The final product name ("Nike Pegasus 43") and the buy-bar name are in the HTML | `index.html` | No late text above the grid. |
 | `fitLabels()` is no longer run again on `document.fonts.ready` | `app.js` | Labels can't change to two lines after the grid has been drawn. It runs once, before the first paint, and again only on resize or rotation. Even then, a two-line button keeps its 48 px height, so the grid does not move. The page uses only system fonts, so no font arrives late. |
 | The gallery keeps a fixed square (`aspect-ratio: 1/1`), and the dots row a fixed 24 px | `styles.css` | Space above the grid is reserved before any image or script arrives. |
-| The five `data-testid` hooks from the profile are on the page | `index.html`, `app.js` | `size-grid`, `size-button` (22), `size-button-sold-out` (4), `main-photo` and `price`. The test ids survive the US/EU switch and Add to Bag. |
+| The five `data-testid` hooks from the profile are on the page | `index.html`, `app.js` | `size-grid`, `size-button` (17 with the 8 December stock), `size-button-sold-out` (9), `main-photo` and `price`. The test ids survive the US/EU switch and Add to Bag. |
 
 ## 4. Results after the change
 

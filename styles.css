@@ -159,8 +159,9 @@ a { -webkit-tap-highlight-color: transparent; }
 .size-btn.two-line .part { display: block; }
 .size-btn.two-line .sep { display: none; }
 .size-btn[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
-.size-btn.is-soldout { background: var(--soft); border-color: var(--soft); color: #9a9a9a; }
-.size-btn.is-soldout .lbl { text-decoration: line-through; }
+/* Sold out: clear grey background + strike-through, same size as every other button (stays tappable for "Notify me") */
+.size-btn.is-soldout { background: #e3e3e3; border-color: #e3e3e3; color: #5f5f5f; }
+.size-btn.is-soldout .lbl { text-decoration: line-through; text-decoration-thickness: 1.5px; }
 .size-btn.is-soldout[aria-pressed="true"] { border-color: #6b6b6b; box-shadow: inset 0 0 0 1px #6b6b6b; }
 .size-grid.has-error .size-btn:not(.is-soldout) { border-color: var(--err); }
 
