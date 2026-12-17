@@ -65,6 +65,16 @@ Measured on 17 Dec 2026 with the settings above. I ran 3 runs on the current cod
 
 **Lighthouse** (`npm run test:lighthouse`, simulated throttling as in the profile): score **100** in all 3 runs, with FCP 1.2 s, LCP 1.2 s, CLS 0 and TBT 0 ms.
 
+**Live site** (https://johnnyduart.github.io/pegasus-43/, commit `b24217f`, 3 runs of `npm test`):
+
+| Check | Run 1 | Run 2 | Run 3 | Budget | Result |
+|---|---|---|---|---|---|
+| Grid moved after first paint | 0 px | 0 px | 0 px | ≤ 0 px | PASS |
+| Grid at first paint | 496 px, 26 buttons | 496 px, 26 buttons | 496 px, 26 buttons | – | complete |
+| Layout shifts | 0 | 0 | 0 | – | – |
+| Smallest size button | 48 px | 48 px | 48 px | ≥ 48 px | PASS |
+| Lighthouse performance | 100 | 100 | 100 | ≥ 90 | PASS |
+
 ## 5. Run the tests yourself
 
 You need Node 18 or newer and Google Chrome. If Chrome is not in its usual place, set `CHROME_PATH`.
