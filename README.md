@@ -1,9 +1,9 @@
+Live: https://pegasus-43-chi.vercel.app/
+
 # Pegasus 43 – página de produto mobile (375 px first)
 
-**Página ao vivo (Vercel): https://pegasus-43-chi.vercel.app/**
-
 - **Stock:** "Pegasus Size and Stock Snapshot – 8 December 2026". São 26 tamanhos: 10 em stock, 7 com stock baixo e 9 esgotados (M 4.5, 6, 9, 10, 11.5, 14, 15, 15.5, 16).
-- **Lighthouse mobile** (Slow 4G, CPU 4x, 375 × 812 @3x), no endereço Vercel: **100/100**, com FCP 0,9 s, LCP 0,9 s, CLS 0 e TBT 0 ms. Relatório em [evidence/lighthouse-mobile-vercel.html](evidence/lighthouse-mobile-vercel.html).
+- **Lighthouse mobile** (Slow 4G, CPU 4x, 375 × 812 @3x), no endereço Vercel: **100/100**, com FCP 0,9 s, LCP 0,9 s, CLS 0 e TBT 0 ms. Relatório em [evidence/lighthouse-mobile-vercel.html](evidence/lighthouse-mobile-vercel.html), com os dados em bruto em [evidence/lighthouse-mobile-vercel.json](evidence/lighthouse-mobile-vercel.json).
 - **Screenshot do telemóvel com um tamanho tocado** (US M 8.5, "Only 3 left"): [evidence/phone-375-size-M8.5-tapped.png](evidence/phone-375-size-M8.5-tapped.png)
 
 Protótipo de UX de uma página de produto para telemóvel, construído a partir do plano da página e da lista de tamanhos e stock (`data.js`).
