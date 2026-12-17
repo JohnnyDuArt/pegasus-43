@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- 375px-first. maximum-scale + user-scalable block pinch-zoom; app.js covers iOS Safari, which ignores them. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Pegasus 43 – Black/White-Volt</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Shoe illustrations (placeholders for the 1125 × 1125 px product photos) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="shoe-side" viewBox="0 0 400 400">
+      <path d="M40 262 Q38 290 70 294 L330 294 Q362 292 362 266 L360 252 L42 252 Z" style="fill:var(--shoe-sole,#1a1a1a)"/>
+      <path d="M44 240 Q46 212 80 204 L150 192 Q172 160 200 138 Q228 118 258 118 Q282 118 292 134 L312 168 Q352 176 364 222 Q342 236 300 238 L60 238 Q46 238 44 240 Z" style="fill:var(--shoe-upper,#111)"/>
+      <g style="fill:var(--shoe-mesh,#ffffff)" opacity=".14">
+        <circle cx="70" cy="222" r="3"/><circle cx="84" cy="214" r="3"/><circle cx="98" cy="222" r="3"/><circle cx="112" cy="210" r="3"/><circle cx="126" cy="220" r="3"/><circle cx="140" cy="206" r="3"/>
+      </g>
+      <path d="M262 122 Q290 112 304 128 L318 166" fill="none" stroke="#3a3a3a" stroke-width="6" stroke-linecap="round"/>
+      <g stroke="#fff" stroke-width="5" stroke-linecap="round">
+        <path d="M168 176 l14 10"/><path d="M186 158 l14 10"/><path d="M204 142 l14 10"/><path d="M226 130 l12 11"/>
+      </g>
+      <rect x="300" y="126" width="11" height="26" rx="4" transform="rotate(-28 305 139)" style="fill:var(--shoe-accent,#d7ff3a)"/>
+      <path d="M42 246 Q40 272 72 278 L328 278 Q360 276 362 252 L364 222 Q340 236 300 238 L60 238 Q44 238 42 246 Z" style="fill:var(--shoe-mid,#fff)" stroke="#111" stroke-width="3"/>
+      <path d="M72 262 L328 262" stroke-width="6" stroke-linecap="round" style="stroke:var(--shoe-accent,#d7ff3a)"/>
+    </symbol>
+    <symbol id="shoe-top" viewBox="0 0 400 400">
+      <path d="M200 34 C256 34 276 88 274 140 C272 192 266 232 270 282 C274 334 244 368 200 368 C156 368 126 334 130 282 C134 232 128 192 126 140 C124 88 144 34 200 34 Z" fill="#fff" stroke="#bbb" stroke-width="3"/>
+      <path d="M200 46 C248 46 264 94 262 140 C260 190 254 232 258 280 C262 326 238 354 200 354 C162 354 138 326 142 280 C146 232 140 190 138 140 C136 94 152 46 200 46 Z" fill="#111"/>
+      <ellipse cx="200" cy="292" rx="40" ry="46" fill="#3a3a3a"/>
+      <path d="M176 118 h48 v130 h-48 z" fill="#262626"/>
+      <g stroke="#fff" stroke-width="5" stroke-linecap="round">
+        <path d="M172 136 l56 14"/><path d="M228 136 l-56 14"/><path d="M172 166 l56 14"/><path d="M228 166 l-56 14"/><path d="M172 196 l56 14"/><path d="M228 196 l-56 14"/>
+      </g>
+      <rect x="192" y="334" width="16" height="22" rx="4" fill="#d7ff3a"/>
+    </symbol>
+    <symbol id="shoe-sole" viewBox="0 0 400 400">
+      <path d="M200 34 C256 34 276 88 274 140 C272 192 266 232 270 282 C274 334 244 368 200 368 C156 368 126 334 130 282 C134 232 128 192 126 140 C124 88 144 34 200 34 Z" fill="#1a1a1a"/>
+      <g fill="#2e2e2e">
+        <rect x="150" y="70" width="100" height="14" rx="7"/><rect x="142" y="96" width="116" height="14" rx="7"/><rect x="140" y="122" width="120" height="14" rx="7"/><rect x="140" y="148" width="120" height="14" rx="7"/>
+        <rect x="146" y="250" width="108" height="14" rx="7"/><rect x="146" y="276" width="108" height="14" rx="7"/><rect x="150" y="302" width="100" height="14" rx="7"/>
+      </g>
+      <rect x="160" y="180" width="80" height="54" rx="10" fill="#d7ff3a"/>
+    </symbol>
+  </svg>
+
+  <div class="page">
+    <!-- 1. Top bar -->
+    <header class="topbar" id="topbar">
+      <button class="icon-btn" type="button" data-demo="Back" aria-label="Back">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <span class="topbar-title" aria-hidden="true">Pegasus 43</span>
+      <div class="topbar-right">
+        <button class="icon-btn" type="button" data-demo="Search" aria-label="Search">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+        </button>
+        <button class="icon-btn" type="button" data-demo="Bag" aria-label="Bag, 0 items" id="bag-btn">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+          <span class="badge" id="bag-badge" hidden>0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. Gallery -->
+      <section class="gallery" aria-label="Product images">
+        <div class="gallery-track" id="gallery-track" tabindex="0" aria-label="Swipe for more images. Double-tap to zoom.">
+          <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Side view"><use href="#shoe-side"/></svg><figcaption>Placeholder · Side</figcaption></figure>
+          <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Inside view"><g transform="translate(400 0) scale(-1 1)"><use href="#shoe-side" width="400" height="400"/></g></svg><figcaption>Placeholder · Inside</figcaption></figure>
+          <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Angled view"><g transform="rotate(-12 200 200) translate(0 16)"><use href="#shoe-side" width="400" height="400"/></g></svg><figcaption>Placeholder · Angled</figcaption></figure>
+          <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Top view"><use href="#shoe-top"/></svg><figcaption>Placeholder · Top</figcaption></figure>
+          <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Sole view"><use href="#shoe-sole"/></svg><figcaption>Placeholder · Sole</figcaption></figure>
+          <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Heel detail"><g transform="translate(-440 -200) scale(2)"><use href="#shoe-side" width="400" height="400"/></g></svg><figcaption>Placeholder · Heel</figcaption></figure>
+        </div>
+        <button class="icon-btn gallery-expand" type="button" id="gallery-expand" aria-label="View image full screen">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        </button>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+      </section>
+
+      <!-- 3. Title and price -->
+      <section class="title-block">
+        <h1 class="product-name" id="product-name">Pegasus 43</h1>
+        <p class="product-cat">Road Running Shoes</p>
+        <p class="product-color" id="product-color">Black/White-Volt</p>
+        <div class="price-row">
+          <span class="price" id="price">$140</span>
+          <button class="rating-link" type="button" id="rating-link" aria-label="Rated 4.6 out of 5, 128 reviews. Go to reviews">
+            <span class="stars" aria-hidden="true">★★★★<span class="star-dim">★</span></span>
+            <span aria-hidden="true">4.6 (128)</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 4. Colorway -->
+      <section class="colorways" aria-label="Colour">
+        <div class="color-thumb" aria-current="true" title="Black/White-Volt">
+          <svg viewBox="40 80 330 240" aria-hidden="true"><use href="#shoe-side" x="0" y="0" width="400" height="400"/></svg>
+        </div>
+        <p class="color-note">1 colour available</p>
+      </section>
+
+      <!-- 5. Size selector -->
+      <section class="size-section" id="size-section" aria-labelledby="size-title">
+        <div class="size-head">
+          <h2 id="size-title">Select Size</h2>
+          <button class="text-link" type="button" id="size-guide">Size Guide</button>
+        </div>
+        <div class="unit-toggle" role="group" aria-label="Size system">
+          <button class="seg" type="button" data-unit="US" aria-pressed="true">US M/W</button>
+          <button class="seg" type="button" data-unit="EU" aria-pressed="false">EU</button>
+        </div>
+        <div class="size-grid" id="size-grid" role="group" aria-labelledby="size-title"></div>
+        <p class="size-status" id="size-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <!-- 6. Add to Bag and Favorite -->
+      <section class="cta" id="cta">
+        <button class="btn btn-primary" type="button" id="add-btn">Select a size</button>
+        <button class="btn btn-outline" type="button" id="fav-btn" aria-pressed="false">
+          <span id="fav-label">Favorite</span> <span class="heart" id="fav-heart" aria-hidden="true">♡</span>
+        </button>
+      </section>
+
+      <!-- 7. Delivery and returns -->
+      <section class="delivery" aria-label="Delivery and returns">
+        <p><svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><span id="eta">Arrives in 3–5 business days</span></p>
+        <p><svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg><span>Free delivery and 30-day free returns</span></p>
+        <button class="text-link small" type="button" data-demo="Pick up in store">Pick up in store</button>
+      </section>
+
+      <!-- 8. Description and highlights -->
+      <section class="desc" aria-label="Description">
+        <p class="desc-text" id="desc-text">A trusted daily trainer, refined. Softer foam runs heel to toe for a smooth, springy ride, while a breathable engineered mesh upper and a locked-in midfoot keep every stride secure. Durable rubber in high-wear zones means it is just as ready for easy recovery days as it is for long weekend miles and the occasional tempo session.</p>
+        <button class="text-link" type="button" id="read-more" aria-expanded="false" aria-controls="desc-text">Read more</button>
+        <ul class="highlights">
+          <li>Soft, responsive foam cushioning</li>
+          <li>Secure midfoot fit, breathable mesh</li>
+          <li>Built for everyday road miles</li>
+        </ul>
+        <p class="style-code" id="style-code">Style HV7521-001</p>
+      </section>
+
+      <!-- 9. Accordions -->
+      <section class="acc" aria-label="More information">
+        <details id="acc-fit">
+          <summary>Size &amp; Fit <svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="acc-body">
+            <p>Fits true to size. Between sizes? Go half a size up.</p>
+            <p>Sizes run from US M 3.5 / W 5 (EU 35.5) to US M 16 / W 17.5 (EU 50.5). Women's US size is men's US size + 1.5.</p>
+          </div>
+        </details>
+        <details id="acc-delivery">
+          <summary>Delivery &amp; Returns <svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="acc-body">
+            <p>Free standard delivery on every order. Returns are free within 30 days of delivery, unworn and in the original box.</p>
+          </div>
+        </details>
+        <details id="acc-reviews">
+          <summary>Reviews (128) <svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="acc-body">
+            <p class="review-score"><strong>4.6</strong> <span class="stars" aria-hidden="true">★★★★<span class="star-dim">★</span></span> out of 5</p>
+            <p class="placeholder-note">Review content is a placeholder in this prototype.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- 10. You might also like -->
+      <section class="recs" aria-labelledby="recs-title">
+        <h2 id="recs-title">You might also like</h2>
+        <div class="recs-track">
+          <a class="rec-card" href="#" data-demo="Tempo Racer"><div class="rec-img"><svg viewBox="0 0 400 400" aria-hidden="true" style="--shoe-upper:#1f4fd6;--shoe-accent:#ffffff"><use href="#shoe-side"/></svg></div><p class="rec-name">Tempo Racer</p><p class="rec-meta">Road racing</p><p class="rec-price">$160</p></a>
+          <a class="rec-card" href="#" data-demo="Trail Glide 2"><div class="rec-img"><svg viewBox="0 0 400 400" aria-hidden="true" style="--shoe-upper:#4a5a2f;--shoe-accent:#ff7a1a;--shoe-mid:#e9e2d0"><use href="#shoe-side"/></svg></div><p class="rec-name">Trail Glide 2</p><p class="rec-meta">Trail running</p><p class="rec-price">$150</p></a>
+          <a class="rec-card" href="#" data-demo="Cushion Max"><div class="rec-img"><svg viewBox="0 0 400 400" aria-hidden="true" style="--shoe-upper:#e8e8e8;--shoe-mesh:#000;--shoe-accent:#ff3b5c"><use href="#shoe-side"/></svg></div><p class="rec-name">Cushion Max</p><p class="rec-meta">Max cushion</p><p class="rec-price">$170</p></a>
+          <a class="rec-card" href="#" data-demo="Stride Lite"><div class="rec-img"><svg viewBox="0 0 400 400" aria-hidden="true" style="--shoe-upper:#7a2cff;--shoe-accent:#d7ff3a"><use href="#shoe-side"/></svg></div><p class="rec-name">Stride Lite</p><p class="rec-meta">Everyday</p><p class="rec-price">$110</p></a>
+          <a class="rec-card" href="#" data-demo="Pace Knit"><div class="rec-img"><svg viewBox="0 0 400 400" aria-hidden="true" style="--shoe-upper:#c0392b;--shoe-accent:#fff"><use href="#shoe-side"/></svg></div><p class="rec-name">Pace Knit</p><p class="rec-meta">Road running</p><p class="rec-price">$130</p></a>
+        </div>
+      </section>
+    </main>
+
+    <!-- 11. Footer -->
+    <footer class="footer">
+      <ul>
+        <li><a href="#" data-demo="Help">Help</a></li>
+        <li><a href="#" data-demo="Order status">Order status</a></li>
+        <li><a href="#" data-demo="Shipping">Shipping</a></li>
+        <li><a href="#" data-demo="Returns">Returns</a></li>
+      </ul>
+      <p class="legal">Concept prototype for a UX study. Not affiliated with or endorsed by Nike, Inc. Images are placeholders; sizes and stock come from a sample data file. No real purchases are possible.</p>
+    </footer>
+  </div>
+
+  <!-- Bottom buy bar -->
+  <div class="buybar" id="buybar" aria-label="Quick buy">
+    <div class="buybar-inner">
+      <div class="buybar-thumb" aria-hidden="true"><svg viewBox="40 80 330 240"><use href="#shoe-side" width="400" height="400"/></svg></div>
+      <div class="buybar-info">
+        <p class="buybar-name">Pegasus 43</p>
+        <p class="buybar-size" id="buybar-size">Select size</p>
+      </div>
+      <button class="btn btn-primary btn-compact" type="button" id="buybar-btn">Add to Bag</button>
+    </div>
+  </div>
+
+  <!-- Full-screen zoom -->
+  <dialog class="zoom" id="zoom" aria-label="Image viewer">
+    <button class="icon-btn zoom-close" type="button" id="zoom-close" aria-label="Close image viewer">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="zoom-stage" id="zoom-stage"></div>
+    <p class="zoom-hint">Tap the image to zoom in or out</p>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
