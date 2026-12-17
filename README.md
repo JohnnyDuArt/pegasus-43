@@ -22,6 +22,17 @@ Protótipo de UX de uma página de produto para telemóvel, construído a partir
 | `styles.css` | Estilos (mobile first) |
 | `app.js` | Lógica: tamanhos, stock, estados dos botões, galeria, barra inferior |
 | `data.js` | A lista de tamanhos e stock (gerada a partir do JSON) |
+| `speed-budget.json` | Os 3 limites do perfil Slow 4G: performance ≥ 90, a grelha mexe-se 0 px, botões de tamanho ≥ 48 px |
+| `PERFORMANCE.md` | O que empurrava a grelha, o que mudou para o evitar, resultados e como repetir o teste |
+| `perf/` | Testes reprodutíveis: grelha em Slow 4G (`npm run test:grid`), Lighthouse (`npm run test:lighthouse`) e gerador da grelha (`npm run build:grid`) |
+
+## Testes em telemóvel lento
+Ver [PERFORMANCE.md](PERFORMANCE.md). Resumo: com 375 × 812 @3x, Slow 4G e CPU 4x, a grelha aparece completa na primeira pintura e mexe-se **0 px**. O Lighthouse dá **100**.
+
+```bash
+npm install
+npm test
+```
 
 ## Como abrir num tamanho mobile
 1. Abra o `index.html` no Chrome ou no Edge (funciona com duplo clique, sem servidor).

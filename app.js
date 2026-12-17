@@ -258,9 +258,13 @@
     toastTimer = setTimeout(() => els.toast.classList.remove('is-on'), 2400);
   }
 
-  /* ---------- Init ---------- */
-  renderGrid();
+  /* ---------- Init ----------
+     The 26 buttons are already in index.html (pre-rendered), so the grid is complete at first paint.
+     fitLabels() runs here, synchronously, before the first paint; this script sits at the end of <body>.
+     It is NOT re-run on document.fonts.ready: the page only uses system fonts, and a late re-run could
+     switch labels to two lines after the grid has been drawn. It only re-runs on resize / rotation,
+     and a two-line button keeps its 48px height, so even then the grid does not move. */
+  fitLabels();
   updateUI();
   window.addEventListener('resize', fitLabels);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitLabels);
 })();

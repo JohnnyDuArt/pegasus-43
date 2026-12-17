@@ -1,0 +1,16 @@
+{
+  "name": "pegasus-43-mobile-page",
+  "private": true,
+  "description": "375px-first Pegasus 43 product page prototype, with Slow 4G size grid and Lighthouse checks.",
+  "scripts": {
+    "build:grid": "node perf/prerender-grid.mjs",
+    "test:grid": "node perf/grid-test.mjs",
+    "test:lighthouse": "node perf/lighthouse-check.mjs",
+    "test": "npm run test:grid && npm run test:lighthouse"
+  },
+  "devDependencies": {
+    "chrome-launcher": "^1.1.2",
+    "lighthouse": "^12.6.0",
+    "puppeteer-core": "^24.0.0"
+  }
+}
