@@ -69,7 +69,7 @@
     els.grid.innerHTML = SIZES.map(s => {
       const sold = s.stock_status === 'sold_out';
       const aria = `${spokenLabel(s)}${sold ? ', sold out' : ''}`;
-      return `<button type="button" class="size-btn${sold ? ' is-soldout' : ''}" data-sku="${s.sku}" aria-pressed="${state.selected === s.sku}" aria-label="${aria}">${labelHTML(s)}</button>`;
+      return `<button type="button" class="size-btn${sold ? ' is-soldout' : ''}" data-testid="${sold ? 'size-button-sold-out' : 'size-button'}" data-sku="${s.sku}" aria-pressed="${state.selected === s.sku}" aria-label="${aria}">${labelHTML(s)}</button>`;
     }).join('');
     fitLabels();
   }

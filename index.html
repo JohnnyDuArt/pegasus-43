@@ -67,7 +67,7 @@
       <!-- 2. Gallery -->
       <section class="gallery" aria-label="Product images">
         <div class="gallery-track" id="gallery-track" tabindex="0" aria-label="Swipe for more images. Double-tap to zoom.">
-          <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Side view"><use href="#shoe-side"/></svg><figcaption>Placeholder · Side</figcaption></figure>
+          <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Side view" data-testid="main-photo"><use href="#shoe-side"/></svg><figcaption>Placeholder · Side</figcaption></figure>
           <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Inside view"><g transform="translate(400 0) scale(-1 1)"><use href="#shoe-side" width="400" height="400"/></g></svg><figcaption>Placeholder · Inside</figcaption></figure>
           <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Angled view"><g transform="rotate(-12 200 200) translate(0 16)"><use href="#shoe-side" width="400" height="400"/></g></svg><figcaption>Placeholder · Angled</figcaption></figure>
           <figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="Top view"><use href="#shoe-top"/></svg><figcaption>Placeholder · Top</figcaption></figure>
@@ -82,11 +82,11 @@
 
       <!-- 3. Title and price -->
       <section class="title-block">
-        <h1 class="product-name" id="product-name">Pegasus 43</h1>
+        <h1 class="product-name" id="product-name">Nike Pegasus 43</h1>
         <p class="product-cat">Road Running Shoes</p>
         <p class="product-color" id="product-color">Black/White-Volt</p>
         <div class="price-row">
-          <span class="price" id="price">$140</span>
+          <span class="price" id="price" data-testid="price">$140</span>
           <button class="rating-link" type="button" id="rating-link" aria-label="Rated 4.6 out of 5, 128 reviews. Go to reviews">
             <span class="stars" aria-hidden="true">★★★★<span class="star-dim">★</span></span>
             <span aria-hidden="true">4.6 (128)</span>
@@ -112,7 +112,35 @@
           <button class="seg" type="button" data-unit="US" aria-pressed="true">US M/W</button>
           <button class="seg" type="button" data-unit="EU" aria-pressed="false">EU</button>
         </div>
-        <div class="size-grid" id="size-grid" role="group" aria-labelledby="size-title"></div>
+        <div class="size-grid" id="size-grid" data-testid="size-grid" role="group" aria-labelledby="size-title">
+          <!-- Pre-rendered from data.js so the grid is complete at first paint (no pop-in). app.js re-renders it on unit change and after Add to Bag. -->
+          <button type="button" class="size-btn is-soldout" data-testid="size-button-sold-out" data-sku="HV7521-001-035" aria-pressed="false" aria-label="US men's 3.5, women's 5, sold out"><span class="lbl"><span class="part">M 3.5</span><span class="sep"> / </span><span class="part">W 5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-040" aria-pressed="false" aria-label="US men's 4, women's 5.5"><span class="lbl"><span class="part">M 4</span><span class="sep"> / </span><span class="part">W 5.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-045" aria-pressed="false" aria-label="US men's 4.5, women's 6"><span class="lbl"><span class="part">M 4.5</span><span class="sep"> / </span><span class="part">W 6</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-050" aria-pressed="false" aria-label="US men's 5, women's 6.5"><span class="lbl"><span class="part">M 5</span><span class="sep"> / </span><span class="part">W 6.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-055" aria-pressed="false" aria-label="US men's 5.5, women's 7"><span class="lbl"><span class="part">M 5.5</span><span class="sep"> / </span><span class="part">W 7</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-060" aria-pressed="false" aria-label="US men's 6, women's 7.5"><span class="lbl"><span class="part">M 6</span><span class="sep"> / </span><span class="part">W 7.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-065" aria-pressed="false" aria-label="US men's 6.5, women's 8"><span class="lbl"><span class="part">M 6.5</span><span class="sep"> / </span><span class="part">W 8</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-070" aria-pressed="false" aria-label="US men's 7, women's 8.5"><span class="lbl"><span class="part">M 7</span><span class="sep"> / </span><span class="part">W 8.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-075" aria-pressed="false" aria-label="US men's 7.5, women's 9"><span class="lbl"><span class="part">M 7.5</span><span class="sep"> / </span><span class="part">W 9</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-080" aria-pressed="false" aria-label="US men's 8, women's 9.5"><span class="lbl"><span class="part">M 8</span><span class="sep"> / </span><span class="part">W 9.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-085" aria-pressed="false" aria-label="US men's 8.5, women's 10"><span class="lbl"><span class="part">M 8.5</span><span class="sep"> / </span><span class="part">W 10</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-090" aria-pressed="false" aria-label="US men's 9, women's 10.5"><span class="lbl"><span class="part">M 9</span><span class="sep"> / </span><span class="part">W 10.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-095" aria-pressed="false" aria-label="US men's 9.5, women's 11"><span class="lbl"><span class="part">M 9.5</span><span class="sep"> / </span><span class="part">W 11</span></span></button>
+          <button type="button" class="size-btn is-soldout" data-testid="size-button-sold-out" data-sku="HV7521-001-100" aria-pressed="false" aria-label="US men's 10, women's 11.5, sold out"><span class="lbl"><span class="part">M 10</span><span class="sep"> / </span><span class="part">W 11.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-105" aria-pressed="false" aria-label="US men's 10.5, women's 12"><span class="lbl"><span class="part">M 10.5</span><span class="sep"> / </span><span class="part">W 12</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-110" aria-pressed="false" aria-label="US men's 11, women's 12.5"><span class="lbl"><span class="part">M 11</span><span class="sep"> / </span><span class="part">W 12.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-115" aria-pressed="false" aria-label="US men's 11.5, women's 13"><span class="lbl"><span class="part">M 11.5</span><span class="sep"> / </span><span class="part">W 13</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-120" aria-pressed="false" aria-label="US men's 12, women's 13.5"><span class="lbl"><span class="part">M 12</span><span class="sep"> / </span><span class="part">W 13.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-125" aria-pressed="false" aria-label="US men's 12.5, women's 14"><span class="lbl"><span class="part">M 12.5</span><span class="sep"> / </span><span class="part">W 14</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-130" aria-pressed="false" aria-label="US men's 13, women's 14.5"><span class="lbl"><span class="part">M 13</span><span class="sep"> / </span><span class="part">W 14.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-135" aria-pressed="false" aria-label="US men's 13.5, women's 15"><span class="lbl"><span class="part">M 13.5</span><span class="sep"> / </span><span class="part">W 15</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-140" aria-pressed="false" aria-label="US men's 14, women's 15.5"><span class="lbl"><span class="part">M 14</span><span class="sep"> / </span><span class="part">W 15.5</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-145" aria-pressed="false" aria-label="US men's 14.5, women's 16"><span class="lbl"><span class="part">M 14.5</span><span class="sep"> / </span><span class="part">W 16</span></span></button>
+          <button type="button" class="size-btn" data-testid="size-button" data-sku="HV7521-001-150" aria-pressed="false" aria-label="US men's 15, women's 16.5"><span class="lbl"><span class="part">M 15</span><span class="sep"> / </span><span class="part">W 16.5</span></span></button>
+          <button type="button" class="size-btn is-soldout" data-testid="size-button-sold-out" data-sku="HV7521-001-155" aria-pressed="false" aria-label="US men's 15.5, women's 17, sold out"><span class="lbl"><span class="part">M 15.5</span><span class="sep"> / </span><span class="part">W 17</span></span></button>
+          <button type="button" class="size-btn is-soldout" data-testid="size-button-sold-out" data-sku="HV7521-001-160" aria-pressed="false" aria-label="US men's 16, women's 17.5, sold out"><span class="lbl"><span class="part">M 16</span><span class="sep"> / </span><span class="part">W 17.5</span></span></button>
+        </div>
         <p class="size-status" id="size-status" role="status" aria-live="polite"></p>
       </section>
 
@@ -197,7 +225,7 @@
     <div class="buybar-inner">
       <div class="buybar-thumb" aria-hidden="true"><svg viewBox="40 80 330 240"><use href="#shoe-side" width="400" height="400"/></svg></div>
       <div class="buybar-info">
-        <p class="buybar-name">Pegasus 43</p>
+        <p class="buybar-name">Nike Pegasus 43 · $140</p>
         <p class="buybar-size" id="buybar-size">Select size</p>
       </div>
       <button class="btn btn-primary btn-compact" type="button" id="buybar-btn">Add to Bag</button>
